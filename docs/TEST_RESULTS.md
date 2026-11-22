@@ -1,6 +1,6 @@
 # نتائج الاختبارات الفعلية (آلية)
 
-آخر تشغيل: 2026-11-22 23:18:30 — 93 ملف، فشل: 0
+آخر تشغيل: 2026-11-22 23:38:30 — 93 ملف، فشل: 0
 
 هذه النتائج تُنتَج على لابتوب المالك. لا تدّعِ نجاحاً غير مذكور هنا.
 
@@ -21,24 +21,24 @@
 | `assistant/tests/test_b26.py` | PASS | 0.6s |
 | `assistant/tests/test_b28.py` | PASS | 0.3s |
 | `assistant/tests/test_b28_rules.py` | PASS | 0.3s |
-| `assistant/tests/test_b29_rules.py` | PASS | 4.6s |
+| `assistant/tests/test_b29_rules.py` | PASS | 4.8s |
 | `assistant/tests/test_b30_rules.py` | PASS | 1.4s |
 | `assistant/tests/test_b31_ui.py` | PASS | 2.0s |
 | `assistant/tests/test_b32_rules.py` | PASS | 0.2s |
-| `assistant/tests/test_b34_controller.py` | PASS | 7.4s |
-| `assistant/tests/test_b34_core.py` | PASS | 4.2s |
+| `assistant/tests/test_b34_controller.py` | PASS | 7.5s |
+| `assistant/tests/test_b34_core.py` | PASS | 6.8s |
 | `assistant/tests/test_b34_tools.py` | PASS | 0.8s |
-| `assistant/tests/test_b35_core.py` | PASS | 25.7s |
+| `assistant/tests/test_b35_core.py` | PASS | 16.2s |
 | `assistant/tests/test_b35_rules.py` | PASS | 0.2s |
-| `assistant/tests/test_b35_tools.py` | PASS | 0.6s |
-| `assistant/tests/test_b35_ui.py` | PASS | 3.6s |
-| `assistant/tests/test_b36_core.py` | PASS | 10.8s |
+| `assistant/tests/test_b35_tools.py` | PASS | 1.2s |
+| `assistant/tests/test_b35_ui.py` | PASS | 3.8s |
+| `assistant/tests/test_b36_core.py` | PASS | 18.0s |
 | `assistant/tests/test_b36_rules.py` | PASS | 0.2s |
 | `assistant/tests/test_b36_tools.py` | PASS | 0.8s |
 | `assistant/tests/test_b36_ui.py` | PASS | 6.0s |
-| `assistant/tests/test_b37_core.py` | PASS | 5.8s |
+| `assistant/tests/test_b37_core.py` | PASS | 5.9s |
 | `assistant/tests/test_b37_ui.py` | PASS | 3.3s |
-| `assistant/tests/test_b38_tools.py` | PASS | 3.7s |
+| `assistant/tests/test_b38_tools.py` | PASS | 3.5s |
 | `assistant/tests/test_b39_core.py` | PASS | 2.9s |
 | `assistant/tests/test_b39_rules.py` | PASS | 0.9s |
 | `assistant/tests/test_b39_tools.py` | PASS | 0.3s |
@@ -52,11 +52,11 @@
 | `assistant/tests/test_b42_d7.py` | PASS | 0.2s |
 | `assistant/tests/test_b42_redact.py` | PASS | 1.0s |
 | `assistant/tests/test_b42_ui.py` | PASS | 0.4s |
-| `assistant/tests/test_b43_stdio.py` | PASS | 1.1s |
+| `assistant/tests/test_b43_stdio.py` | PASS | 1.0s |
 | `assistant/tests/test_b6.py` | PASS | 0.5s |
-| `assistant/tests/test_b8.py` | PASS | 0.5s |
+| `assistant/tests/test_b8.py` | PASS | 0.6s |
 | `assistant/tests/test_bench.py` | PASS | 0.9s |
-| `assistant/tests/test_benchmarks_20runs.py` | PASS | 2.3s |
+| `assistant/tests/test_benchmarks_20runs.py` | PASS | 2.2s |
 | `assistant/tests/test_budget.py` | PASS | 0.1s |
 | `assistant/tests/test_config.py` | PASS | 0.4s |
 | `assistant/tests/test_controller.py` | PASS | 0.6s |
@@ -83,16 +83,16 @@
 | `assistant/tests/test_deliberate_failures.py` | PASS | 0.2s |
 | `assistant/tests/test_files.py` | PASS | 0.2s |
 | `assistant/tests/test_fuzz.py` | PASS | 5.9s |
-| `assistant/tests/test_fuzz_invariants.py` | PASS | 3.0s |
+| `assistant/tests/test_fuzz_invariants.py` | PASS | 2.9s |
 | `assistant/tests/test_ledger.py` | PASS | 0.3s |
 | `assistant/tests/test_models.py` | PASS | 0.1s |
 | `assistant/tests/test_no_secrets.py` | PASS | 0.1s |
 | `assistant/tests/test_planner.py` | PASS | 0.1s |
-| `assistant/tests/test_planner_executor_verifier.py` | PASS | 0.1s |
+| `assistant/tests/test_planner_executor_verifier.py` | PASS | 0.2s |
 | `assistant/tests/test_providers.py` | PASS | 0.1s |
 | `assistant/tests/test_router.py` | PASS | 0.1s |
-| `assistant/tests/test_rules.py` | PASS | 3.1s |
-| `assistant/tests/test_runner.py` | PASS | 1.0s |
+| `assistant/tests/test_rules.py` | PASS | 3.2s |
+| `assistant/tests/test_runner.py` | PASS | 1.1s |
 | `assistant/tests/test_safety.py` | PASS | 0.1s |
 | `assistant/tests/test_scripts.py` | PASS | 0.0s |
 | `assistant/tests/test_shell.py` | PASS | 0.1s |
@@ -214,7 +214,7 @@ Tk callback error: <class 'ValueError'>: boom-b35
 ```
 ### assistant/tests/test_b36_core.py
 ```
-sort 1500 files: 4 runs, 1516 steps, 8.7s
+sort 1500 files: 4 runs, 1516 steps, 15.3s
 PASS: test_b36_core completed successfully
 ```
 ### assistant/tests/test_b36_rules.py
@@ -266,7 +266,7 @@ PASS: test_b39_rules completed successfully
 t4: 3/3 = 100% (ويلسون 95% الأدنى 44%) PASS
 t5: 3/3 = 100% (ويلسون 95% الأدنى 44%) PASS
 البوابة الكلية: PASS
-كُتب التقرير: C:\Users\AkarTech\AppData\Local\Temp\tmp56_ezu8j\sub\M.md (لم يُنفَّذ commit؛ راجعه ثم ارفعه بنفسك)
+كُتب التقرير: C:\Users\AkarTech\AppData\Local\Temp\tmpxxl6fu27\sub\M.md (لم يُنفَّذ commit؛ راجعه ثم ارفعه بنفسك)
 PASS: test_b39_tools completed successfully
 ```
 ### assistant/tests/test_b39_ui.py
